@@ -43,4 +43,5 @@ I've worked building Data & Bussiness Analysis tools and ETL workflows for finte
 
 ### :fire: My Stats:
 
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=cthadeufaria)](https://github.com/stats-organization/github-stats-extended)
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cthadeufaria&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
